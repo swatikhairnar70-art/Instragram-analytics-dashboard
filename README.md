@@ -1,14 +1,13 @@
 # Instragram-analytics-dashboard
-visualizing instragram 
 # Instagram Analytics Dashboard
 
 An analysis of 6 months of Instagram account data (Jan - Jun 2025) to understand follower growth, reach, and which content performs best. Built with Python for the analysis and an interactive HTML dashboard for the results.
 
-**Live dashboard:** https://swatikhairnar.github.io/instagram-analytics-dashboard/
+**Live dashboard:** https://swatikhairnar70-art.github.io/Instragram-analytics-dashboard/
 
 ## Dataset
 
-180 days of daily account data (`data/instagram_analytics.csv`) with these columns:
+180 days of daily account data (`instagram_analytics.csv`) with these columns:
 `date`, `day_of_week`, `posts_count`, `post_type`, `likes`, `comments`, `shares`, `saves`, `reach`, `impressions`, `profile_visits`, `total_followers`
 
 Note: 87 rows have an empty `post_type`. These are days with no post, not missing data.
@@ -36,26 +35,22 @@ Note: 87 rows have an empty `post_type`. These are days with no post, not missin
 
 ## Charts
 
-![Followers over time](charts/time_vs_followers_line.png)
+![Followers over time](time_vs_followers_line.png)
 
-![Impressions comparison](charts/impression_comparision.png)
+![Impressions comparison](impression_comparision.png)
 
 ## Project Structure
 
-```
-instagram-analytics-dashboard/
-├── index.html          # interactive dashboard
-├── analysis.py         # Python analysis and Matplotlib charts
-├── data/
-│   └── instagram_analytics.csv
-├── charts/
-│   ├── time_vs_followers_line.png
-│   └── impression_comparision.png
-└── README.md
-```
+- `index.html`: interactive dashboard
+- `visualizing_instagram.py`: Python analysis and Matplotlib charts
+- `instagram_analytics.csv` / `instagram_analytics.xlsx`: dataset
+- `time_vs_followers_line.png`, `impression_comparision.png`: charts
+- `README.md`
 
 ## How to Run
 
 1. Install the libraries: `pip install pandas matplotlib openpyxl`
-2. Run the analysis: `python analysis.py`
+2. Run the analysis: `python visualizing_instagram.py`
 3. Open `index.html` in a browser to see the dashboard (needs an internet connection for the charts library)
+
+
